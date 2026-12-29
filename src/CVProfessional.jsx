@@ -29,13 +29,14 @@ export default function CVProfessional() {
             CYRIL GOURDON
           </h1>
           <p className="text-sm font-semibold text-gray-700 mb-2">
-            Ingénieur Industriel – Consultant IA – Technico-Commercial
+            Consultant IA – Ingénieur Industriel
           </p>
           <div className="flex flex-wrap gap-x-3 gap-y-0.5 text-[10px] text-gray-600">
             <span>📍 27, rue Paul Deviolaine, 02200 Soissons</span>
             <span>📞 06 15 60 33 44</span>
             <span>📧 cyril.gourdon.02@gmail.com</span>
             <span>🔗 linkedin.com/in/cyril-gourdon/</span>
+            <span>📧 https://www.alicia-gpt.com/</span>
           </div>
         </div>
       </div>
